@@ -1,4 +1,3 @@
-#!/usr/bin/env python3
 """Gate de privacidade: falha se achar PII/segredo obvio no repo."""
 import pathlib
 import re

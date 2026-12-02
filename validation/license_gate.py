@@ -1,4 +1,3 @@
-#!/usr/bin/env python3
 """Gate de licenca: todo item do MANIFEST precisa de license e md5."""
 import json
 import pathlib
@@ -22,9 +21,8 @@ def main() -> None:
             bad.append(f"{it.get('id', '?')}: license ausente")
         if not it.get("md5") and not it.get("sha256"):
             bad.append(f"{it.get('id', '?')}: hash ausente")
-        if it.get("license", "").lower() in {"cc-by-nc", "non-commercial", "noassertion"}:
-            if it.get("payload", False):
-                bad.append(f"{it.get('id', '?')}: payload restrito")
+        if it.get("license", "").lower() in {"cc-by-nc", "non-commercial", "noassertion"} and it.get("payload", False):
+            bad.append(f"{it.get('id', '?')}: payload restrito")
     if bad:
         print("LICENSE FAIL:")
         print("\n".join(bad[:20]))

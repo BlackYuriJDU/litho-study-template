@@ -1,4 +1,3 @@
-#!/usr/bin/env python3
 """Gate de preflight: falha se o JSON nao tiver os campos/minimos da classe T."""
 import json
 import pathlib
