@@ -1,0 +1,8 @@
+{
+  "template:fixture:001": {
+    "value": 0,
+    "unit": "fixture",
+    "evidence_id": "template:fixture:001",
+    "note": "fixture de estrutura; nao e numero real"
+  }
+}

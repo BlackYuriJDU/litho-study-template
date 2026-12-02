@@ -1,0 +1,11 @@
+cff-version: 1.2.0
+message: "Se usar este estudo, cite como abaixo."
+title: "<titulo>"
+version: "0.1.0"
+date-released: "<YYYY-MM-DD>"
+license: "MIT"
+authors:
+  - family-names: "Araújo da Silva"
+    given-names: "Arthur"
+    alias: "BlackYuriJDU"
+    affiliation: "Independent Researcher, Brazil"

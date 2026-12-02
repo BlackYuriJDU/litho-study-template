@@ -1,0 +1,25 @@
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+*.egg-info/
+build/
+dist/
+
+# Data
+data/raw/
+data/*.gz
+data/*.tsv
+data/*.csv
+
+# Local
+.env
+.env.*
+!.env.example
+.venv/
+venv/
+
+# OS
+.DS_Store
+Thumbs.db

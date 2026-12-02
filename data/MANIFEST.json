@@ -1,0 +1,17 @@
+{
+  "study_id": "<study_id>",
+  "generated_at": "<ISO-8601>",
+  "items": [
+    {
+      "id": "<dataset-id>",
+      "source": "<URL>",
+      "bytes": 0,
+      "md5": "<md5>",
+      "sha256": "<sha256>",
+      "license": "<MIT|CC-BY-4.0|public|restricted>",
+      "retrieved": "<YYYY-MM-DD>",
+      "payload": false,
+      "notes": "<o que foi baixado e o que nao foi>"
+    }
+  ]
+}
